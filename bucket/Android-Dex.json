@@ -1,15 +1,15 @@
 {
-    "version": "1.7",
+    "version": "1.8",
     "description": "通过ADB实现Android完整的桌面体验",
     "homepage": "https://github.com/Shrey113/Android-Dex",
     "license": "Unlicense",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Shrey113/Android-Dex/releases/download/Android-Dex-v.1.7/Android_Dex_Windows_x64.zip#/Android-Dex.zip",
-            "hash": "f3ed53d42786319442737c30040a72a10223841ef85e6f51415505575fc210aa"
+            "url": "https://github.com/Shrey113/Android-Dex/releases/download/Android-Dex-v.1.8/Android_Dex_Windows_x64.zip#/Android-Dex.zip",
+            "hash": "4eab4659be81d4fcce212f876e77391836445a24aff5c59eb5b4690f298ce809"
         },
         "arm64": {
-            "url": "https://github.com/Shrey113/Android-Dex/releases/download/Android-Dex-v.1.7/Android_Dex_Windows_ARM64.zip#/Android-Dex.zip",
+            "url": "https://github.com/Shrey113/Android-Dex/releases/download/Android-Dex-v.1.8/Android_Dex_Windows_ARM64.zip#/Android-Dex.zip",
             "hash": "62ceb98f3005b11db2c79e27fb05deec8fcae94196bec41b5f23c46d3603ae9b"
         }
     },
